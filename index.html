@@ -3,60 +3,164 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sports Companion — Support</title>
+  <title>LockIn — AI-Powered Sports Companion</title>
+  <meta name="description" content="LockIn is your AI-powered sports companion. Live scores, AI chat, team stats, and personalized sports content for iOS and Android.">
+  <link rel="icon" type="image/png" href="images/icon.png">
   <style>
-    :root { --bg: #0a0a0a; --card: #141414; --border: #222; --text: #e5e5e5; --muted: #888; --accent: #3b82f6; }
+    :root { --bg: #0a0a0a; --card: #141414; --border: #222; --text: #e5e5e5; --muted: #888; --accent: #22c55e; --accent-dim: #16a34a; --blue: #3b82f6; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    .container { max-width: 680px; margin: 0 auto; padding: 48px 24px; }
-    .hero { text-align: center; margin-bottom: 48px; }
-    .hero h1 { font-size: 2rem; margin-bottom: 8px; }
-    .hero p { color: var(--muted); font-size: 1.1rem; }
+    .container { max-width: 960px; margin: 0 auto; padding: 48px 24px; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Nav */
+    .nav { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 48px; font-size: 0.9rem; }
+    .nav a { color: var(--muted); }
+    .nav a:hover, .nav a.active { color: var(--text); text-decoration: none; }
+
+    /* Hero */
+    .hero { text-align: center; margin-bottom: 56px; }
+    .hero-icon { width: 80px; height: 80px; border-radius: 20px; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.4rem; margin-bottom: 8px; }
+    .hero p { color: var(--muted); font-size: 1.15rem; max-width: 520px; margin: 0 auto; }
+
+    /* Screenshots */
+    .screenshots { display: flex; gap: 16px; justify-content: center; margin-bottom: 56px; overflow-x: auto; padding: 0 16px; }
+    .screenshot-wrapper { flex-shrink: 0; width: 180px; }
+    .screenshot-wrapper img { width: 100%; border-radius: 16px; border: 1px solid var(--border); }
+    .screenshot-label { text-align: center; color: var(--muted); font-size: 0.75rem; margin-top: 8px; }
+
+    /* Cards */
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin-bottom: 16px; }
     .card h2 { font-size: 1.2rem; margin-bottom: 12px; }
     .card p, .card li { color: var(--muted); }
     .card ul { padding-left: 20px; }
-    .card li { margin-bottom: 6px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .nav { display: flex; gap: 24px; justify-content: center; margin-bottom: 32px; }
-    .nav a { color: var(--muted); font-size: 0.9rem; }
-    .nav a:hover, .nav a.active { color: var(--text); }
+    .card li { margin-bottom: 8px; }
+
+    /* Features grid */
+    .features { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .feature { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .feature h3 { font-size: 1rem; margin-bottom: 6px; }
+    .feature p { color: var(--muted); font-size: 0.9rem; }
+    .feature-icon { font-size: 1.5rem; margin-bottom: 8px; }
+
+    /* Alert/CTA */
+    .alert { background: #1a1a2e; border: 1px solid #2d2d4a; border-radius: 12px; padding: 20px; margin-bottom: 16px; text-align: center; }
+    .alert h3 { color: #f87171; margin-bottom: 8px; }
+    .alert p { color: var(--muted); font-size: 0.95rem; }
+
     footer { text-align: center; margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+
+    @media (max-width: 640px) {
+      .features { grid-template-columns: 1fr; }
+      .screenshots { gap: 12px; }
+      .screenshot-wrapper { width: 150px; }
+      .hero h1 { font-size: 1.8rem; }
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="hero">
-      <h1>Sports Companion</h1>
-      <p>Your AI-powered sports assistant</p>
-    </div>
     <nav class="nav">
-      <a href="./" class="active">Support</a>
+      <a href="./" class="active">Home & Support</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
+      <a href="delete-account.html">Delete Account</a>
     </nav>
 
-    <div class="card">
-      <h2>Contact Support</h2>
-      <p>Having trouble with Sports Companion? We're here to help.</p>
-      <br>
-      <p>Email us at <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a></p>
+    <div class="hero">
+      <img src="images/icon.png" alt="LockIn app icon" class="hero-icon">
+      <h1>LockIn</h1>
+      <p>Your AI-powered sports companion. Live scores, smart conversations, and personalized content for the sports you love.</p>
     </div>
 
+    <!-- App Screenshots -->
+    <div class="screenshots">
+      <div class="screenshot-wrapper">
+        <img src="images/screen-chat.png" alt="AI Chat — personalized sports prompts" loading="lazy">
+        <div class="screenshot-label">AI Chat</div>
+      </div>
+      <div class="screenshot-wrapper">
+        <img src="images/screen-scores.png" alt="Live scores with auto-refresh" loading="lazy">
+        <div class="screenshot-label">Live Scores</div>
+      </div>
+      <div class="screenshot-wrapper">
+        <img src="images/screen-explore.png" alt="Explore leagues and teams" loading="lazy">
+        <div class="screenshot-label">Explore</div>
+      </div>
+      <div class="screenshot-wrapper">
+        <img src="images/screen-ai-response.png" alt="AI assistant answering sports questions" loading="lazy">
+        <div class="screenshot-label">AI Responses</div>
+      </div>
+      <div class="screenshot-wrapper">
+        <img src="images/screen-match-stats.png" alt="Detailed match statistics" loading="lazy">
+        <div class="screenshot-label">Match Stats</div>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">&#x1F4AC;</div>
+        <h3>AI Sports Chat</h3>
+        <p>Ask anything about sports. Get real-time answers with web search and standings data built in.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">&#x26BD;</div>
+        <h3>Live Scores</h3>
+        <p>Real-time scores across NFL, NBA, MLB, NHL, Premier League, La Liga, and 50+ leagues worldwide.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">&#x2B50;</div>
+        <h3>Personalized</h3>
+        <p>Follow your favorite sports, leagues, and teams. Get content tailored to what you care about.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">&#x1F4CA;</div>
+        <h3>Stats & Standings</h3>
+        <p>Explore team rosters, match statistics, league standings, and detailed game breakdowns.</p>
+      </div>
+    </div>
+
+    <!-- Support -->
+    <div class="card">
+      <h2>Contact Support</h2>
+      <p>Having trouble with LockIn? We're here to help.</p>
+      <br>
+      <p>Email us at <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a></p>
+      <br>
+      <p>We typically respond within 24 hours.</p>
+    </div>
+
+    <!-- FAQ -->
     <div class="card">
       <h2>Frequently Asked Questions</h2>
       <ul>
-        <li><strong>How do I change my favorite teams?</strong><br>Go to Profile → My Favorites → Favorite Teams to add or remove teams.</li>
+        <li><strong>How do I change my favorite teams?</strong><br>Go to Profile &rarr; My Favorites &rarr; Favorite Teams to add or remove teams.</li>
         <li><strong>Are live scores real-time?</strong><br>Scores refresh automatically every 30 seconds for live games.</li>
         <li><strong>Is the AI chat free?</strong><br>Free users get 200 messages per day. Premium unlocks 1,000 messages per day.</li>
         <li><strong>Which sports are supported?</strong><br>NFL, NBA, MLB, NHL, MLS, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga MX, Champions League, Formula 1, NASCAR, UFC, PGA Tour, and more.</li>
+        <li><strong>How do I delete my account?</strong><br>Open the app and go to Profile &rarr; Delete Account. You can also <a href="delete-account.html">request deletion via our website</a>.</li>
+        <li><strong>What platforms is LockIn available on?</strong><br>LockIn is available on iOS (16.0+) and Android (API level 24+).</li>
       </ul>
     </div>
 
+    <!-- Account Deletion CTA -->
+    <div class="alert">
+      <h3>Need to delete your account?</h3>
+      <p>You can delete your account and all associated data from within the app, or <a href="delete-account.html">request deletion online</a>.</p>
+    </div>
+
+    <!-- App Info -->
     <div class="card">
       <h2>App Information</h2>
-      <p>Version: 1.0.0<br>Requires iOS 16.0 or later.</p>
+      <p>
+        <strong>App name:</strong> LockIn<br>
+        <strong>Developer:</strong> Randy Levine<br>
+        <strong>Platforms:</strong> iOS 16.0+ and Android (API level 24+)<br>
+        <strong>Contact:</strong> <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a>
+      </p>
     </div>
 
     <footer>&copy; 2026 Randy Levine. All rights reserved.</footer>

@@ -3,92 +3,144 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Sports Companion</title>
+  <title>Privacy Policy — LockIn</title>
+  <meta name="description" content="Privacy Policy for LockIn, the AI-powered sports companion app.">
+  <link rel="icon" type="image/png" href="images/icon.png">
   <style>
-    :root { --bg: #0a0a0a; --card: #141414; --border: #222; --text: #e5e5e5; --muted: #888; --accent: #3b82f6; }
+    :root { --bg: #0a0a0a; --card: #141414; --border: #222; --text: #e5e5e5; --muted: #888; --blue: #3b82f6; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
     .container { max-width: 680px; margin: 0 auto; padding: 48px 24px; }
     .hero { text-align: center; margin-bottom: 48px; }
+    .hero-icon { width: 64px; height: 64px; border-radius: 16px; margin-bottom: 12px; }
     .hero h1 { font-size: 2rem; margin-bottom: 8px; }
     .hero p { color: var(--muted); font-size: 1.1rem; }
     h2 { font-size: 1.2rem; margin: 28px 0 12px; }
     p, li { color: var(--muted); }
     ul { padding-left: 20px; margin-bottom: 12px; }
     li { margin-bottom: 4px; }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: var(--blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .nav { display: flex; gap: 24px; justify-content: center; margin-bottom: 32px; }
-    .nav a { color: var(--muted); font-size: 0.9rem; }
-    .nav a:hover, .nav a.active { color: var(--text); }
+    .nav { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 32px; font-size: 0.9rem; }
+    .nav a { color: var(--muted); }
+    .nav a:hover, .nav a.active { color: var(--text); text-decoration: none; }
     .content { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 32px; }
     footer { text-align: center; margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="hero">
-      <h1>Sports Companion</h1>
-      <p>Privacy Policy</p>
-    </div>
     <nav class="nav">
-      <a href="./">Support</a>
+      <a href="./">Home & Support</a>
       <a href="privacy.html" class="active">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
+      <a href="delete-account.html">Delete Account</a>
     </nav>
+
+    <div class="hero">
+      <img src="images/icon.png" alt="LockIn app icon" class="hero-icon">
+      <h1>LockIn</h1>
+      <p>Privacy Policy</p>
+    </div>
 
     <div class="content">
       <p><strong>Effective date:</strong> February 3, 2026</p>
 
+      <p>Randy Levine ("we", "us", "our") operates the LockIn mobile application ("the App"). This Privacy Policy explains how we collect, use, and protect your personal information when you use the App.</p>
+
       <h2>1. Information We Collect</h2>
-      <p>Sports Companion collects the following information:</p>
+      <p>LockIn collects the following information:</p>
       <ul>
-        <li><strong>Account information:</strong> Name and email address when you sign in with Google or Apple.</li>
+        <li><strong>Account information:</strong> Name and email address provided when you sign in with Google or Apple. We do not store your password; authentication is handled entirely by your sign-in provider.</li>
         <li><strong>Preferences:</strong> Your selected favorite sports, leagues, and teams.</li>
         <li><strong>Chat messages:</strong> Conversations with the AI assistant are stored to provide conversation history.</li>
-        <li><strong>Usage data:</strong> Message counts for enforcing daily usage limits.</li>
+        <li><strong>Usage data:</strong> Message counts and token usage for enforcing daily and monthly usage limits.</li>
       </ul>
+      <p>We do <strong>not</strong> collect location data, device identifiers for advertising, contacts, photos, or any data beyond what is listed above.</p>
 
       <h2>2. How We Use Your Information</h2>
       <p>We use your information to:</p>
       <ul>
         <li>Provide personalized sports scores and content based on your preferences.</li>
         <li>Power AI chat conversations relevant to your favorite teams and sports.</li>
-        <li>Enforce usage limits and maintain service quality.</li>
-        <li>Improve the app experience.</li>
+        <li>Enforce usage limits based on your subscription tier.</li>
+        <li>Improve the app experience and fix issues.</li>
       </ul>
+      <p>We do <strong>not</strong> sell, rent, or share your personal information with third parties for marketing or advertising purposes.</p>
 
       <h2>3. Third-Party Services</h2>
-      <p>Sports Companion uses the following third-party services:</p>
+      <p>LockIn uses the following third-party services to operate:</p>
       <ul>
-        <li><strong>Supabase:</strong> Authentication and data storage.</li>
-        <li><strong>OpenAI:</strong> AI chat responses. Your messages are sent to OpenAI's API for processing. See <a href="https://openai.com/policies/privacy-policy">OpenAI's Privacy Policy</a>.</li>
-        <li><strong>TheSportsDB:</strong> Sports data including scores, standings, and team information.</li>
-        <li><strong>Google Sign-In / Apple Sign-In:</strong> Authentication only. We receive your name and email.</li>
+        <li><strong>Supabase:</strong> Authentication, data storage, and serverless functions. Supabase stores your account information, preferences, chat history, and usage data. See <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase's Privacy Policy</a>.</li>
+        <li><strong>OpenAI:</strong> AI chat responses. Your chat messages are sent to OpenAI's API for processing. OpenAI does not use API data for model training. See <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI's Privacy Policy</a>.</li>
+        <li><strong>TheSportsDB:</strong> Sports data including scores, standings, and team information. No user data is sent to TheSportsDB.</li>
+        <li><strong>Google Sign-In / Apple Sign-In:</strong> Authentication only. We receive your name and email address from your sign-in provider. No additional profile data is accessed.</li>
       </ul>
 
       <h2>4. Data Storage and Security</h2>
-      <p>Your data is stored securely on Supabase servers with row-level security policies ensuring you can only access your own data. Authentication tokens are stored securely on your device using encrypted storage.</p>
+      <p>Your data is stored securely on Supabase servers with row-level security (RLS) policies, ensuring you can only access your own data. Authentication tokens are stored securely on your device using encrypted storage (expo-secure-store). All data is transmitted over HTTPS.</p>
 
       <h2>5. Data Retention</h2>
-      <p>Your account data and chat history are retained as long as you have an active account. You can delete your conversation history at any time from within the app.</p>
-
-      <h2>6. Your Rights</h2>
-      <p>You can:</p>
+      <p>Your account data and chat history are retained as long as you have an active account. You can:</p>
       <ul>
-        <li>Update your preferences at any time in the app.</li>
-        <li>Delete your chat conversations from the app.</li>
-        <li>Request deletion of your account and all associated data by contacting us.</li>
+        <li>Delete individual chat conversations at any time from within the app.</li>
+        <li>Delete all chat history at once from the Chats tab.</li>
+        <li>Delete your entire account and all associated data (see <a href="delete-account.html">Account Deletion</a>).</li>
+      </ul>
+      <p>Upon account deletion, all your personal data is permanently removed from our servers. We may retain anonymized, aggregated data that cannot be used to identify you.</p>
+
+      <h2>6. Account Deletion</h2>
+      <p>You have the right to delete your account and all associated data at any time:</p>
+      <ul>
+        <li><strong>In the app:</strong> Go to Profile &rarr; Delete Account. Your data is deleted immediately.</li>
+        <li><strong>Via the web:</strong> Visit our <a href="delete-account.html">Account Deletion page</a> and submit a request. We will process it within 7 business days.</li>
+        <li><strong>Via email:</strong> Contact <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a> with your account email address.</li>
+      </ul>
+      <p>Deletion permanently removes your account information, preferences, chat history, and usage data. This action cannot be undone.</p>
+
+      <h2>7. Your Rights</h2>
+      <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+      <ul>
+        <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+        <li><strong>Correction:</strong> Request correction of inaccurate personal data.</li>
+        <li><strong>Deletion:</strong> Request deletion of your personal data (see <a href="delete-account.html">Account Deletion</a>).</li>
+        <li><strong>Portability:</strong> Request a copy of your data in a machine-readable format.</li>
+        <li><strong>Restriction:</strong> Request that we restrict processing of your data.</li>
+        <li><strong>Objection:</strong> Object to processing of your data for specific purposes.</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a>. We will respond within 30 days.</p>
+
+      <h2>8. California Privacy Rights (CCPA/CPRA)</h2>
+      <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA):</p>
+      <ul>
+        <li><strong>Right to know:</strong> You can request details about the personal information we collect, use, and disclose.</li>
+        <li><strong>Right to delete:</strong> You can request deletion of your personal information.</li>
+        <li><strong>Right to opt out of sale:</strong> We do <strong>not</strong> sell your personal information to third parties.</li>
+        <li><strong>Non-discrimination:</strong> We will not discriminate against you for exercising your privacy rights.</li>
       </ul>
 
-      <h2>7. Children's Privacy</h2>
-      <p>Sports Companion is not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
+      <h2>9. European Privacy Rights (GDPR)</h2>
+      <p>If you are located in the European Economic Area (EEA), United Kingdom, or Switzerland, we process your personal data on the following legal bases:</p>
+      <ul>
+        <li><strong>Contract performance:</strong> Processing necessary to provide the App's services (account management, chat functionality, personalized content).</li>
+        <li><strong>Legitimate interest:</strong> Processing for service improvement and usage enforcement.</li>
+        <li><strong>Consent:</strong> Where required, we obtain your consent before processing.</li>
+      </ul>
+      <p>You have all the rights listed in Section 7, plus the right to lodge a complaint with your local data protection authority.</p>
 
-      <h2>8. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date.</p>
+      <h2>10. Children's Privacy</h2>
+      <p>LockIn is not intended for children under the age of 13 (or the applicable age of consent in your jurisdiction). We do not knowingly collect personal information from children. If we discover that a child has provided us with personal information, we will delete it promptly. If you believe a child has provided us with personal data, contact us at <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a>.</p>
 
-      <h2>9. Contact Us</h2>
-      <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a>.</p>
+      <h2>11. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. If we make material changes, we will notify users through the app or by email. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+      <h2>12. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy or wish to exercise your data rights, contact us at:</p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:randylevine71@gmail.com">randylevine71@gmail.com</a><br>
+        <strong>Developer:</strong> Randy Levine<br>
+        <strong>App:</strong> LockIn
+      </p>
     </div>
 
     <footer>&copy; 2026 Randy Levine. All rights reserved.</footer>
